@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"T:\\wt-engine\\Projects\\FTD\\Source\\FTD\\FTD.Build.cs",
+		"T:\\wt-engine\\Projects\\FTD\\Source\\FTD.Target.cs",
+		"T:\\wt-engine\\Projects\\FTD\\Source\\FTDEditor.Target.cs"
+	],
+	"EngineVersion": "5.5.4"
+}

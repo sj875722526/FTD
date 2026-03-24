@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "FTD",
+			"Path": "..\\Source\\FTD.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "FTDEditor",
+			"Path": "..\\Source\\FTDEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

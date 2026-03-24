@@ -1,0 +1,694 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Invalid|x64">
+      <Configuration>Invalid</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Invalid|arm64">
+      <Configuration>Invalid</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|arm64">
+      <Configuration>Debug</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Debug|x64">
+      <Configuration>Win64_arm64ec_Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Debug|arm64">
+      <Configuration>Win64_arm64ec_Debug</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_Editor|x64">
+      <Configuration>Debug_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug_Editor|arm64">
+      <Configuration>Debug_Editor</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Debug_Editor|x64">
+      <Configuration>Win64_arm64ec_Debug_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Debug_Editor|arm64">
+      <Configuration>Win64_arm64ec_Debug_Editor</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_Debug|x64">
+      <Configuration>Linux_Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_Debug|arm64">
+      <Configuration>Linux_Debug</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_Debug_Editor|x64">
+      <Configuration>Linux_Debug_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_Debug_Editor|arm64">
+      <Configuration>Linux_Debug_Editor</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="LinuxArm64_Debug|x64">
+      <Configuration>LinuxArm64_Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="LinuxArm64_Debug|arm64">
+      <Configuration>LinuxArm64_Debug</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="DebugGame|x64">
+      <Configuration>DebugGame</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="DebugGame|arm64">
+      <Configuration>DebugGame</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_DebugGame|x64">
+      <Configuration>Win64_arm64ec_DebugGame</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_DebugGame|arm64">
+      <Configuration>Win64_arm64ec_DebugGame</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="DebugGame_Editor|x64">
+      <Configuration>DebugGame_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="DebugGame_Editor|arm64">
+      <Configuration>DebugGame_Editor</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_DebugGame_Editor|x64">
+      <Configuration>Win64_arm64ec_DebugGame_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_DebugGame_Editor|arm64">
+      <Configuration>Win64_arm64ec_DebugGame_Editor</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_DebugGame|x64">
+      <Configuration>Linux_DebugGame</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_DebugGame|arm64">
+      <Configuration>Linux_DebugGame</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_DebugGame_Editor|x64">
+      <Configuration>Linux_DebugGame_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_DebugGame_Editor|arm64">
+      <Configuration>Linux_DebugGame_Editor</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="LinuxArm64_DebugGame|x64">
+      <Configuration>LinuxArm64_DebugGame</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="LinuxArm64_DebugGame|arm64">
+      <Configuration>LinuxArm64_DebugGame</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Development|x64">
+      <Configuration>Development</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Development|arm64">
+      <Configuration>Development</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Development|x64">
+      <Configuration>Win64_arm64ec_Development</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Development|arm64">
+      <Configuration>Win64_arm64ec_Development</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Development_Editor|x64">
+      <Configuration>Development_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Development_Editor|arm64">
+      <Configuration>Development_Editor</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Development_Editor|x64">
+      <Configuration>Win64_arm64ec_Development_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Development_Editor|arm64">
+      <Configuration>Win64_arm64ec_Development_Editor</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_Development|x64">
+      <Configuration>Linux_Development</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_Development|arm64">
+      <Configuration>Linux_Development</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_Development_Editor|x64">
+      <Configuration>Linux_Development_Editor</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_Development_Editor|arm64">
+      <Configuration>Linux_Development_Editor</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="LinuxArm64_Development|x64">
+      <Configuration>LinuxArm64_Development</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="LinuxArm64_Development|arm64">
+      <Configuration>LinuxArm64_Development</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Test|x64">
+      <Configuration>Test</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Test|arm64">
+      <Configuration>Test</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Test|x64">
+      <Configuration>Win64_arm64ec_Test</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Test|arm64">
+      <Configuration>Win64_arm64ec_Test</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_Test|x64">
+      <Configuration>Linux_Test</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_Test|arm64">
+      <Configuration>Linux_Test</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="LinuxArm64_Test|x64">
+      <Configuration>LinuxArm64_Test</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="LinuxArm64_Test|arm64">
+      <Configuration>LinuxArm64_Test</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Shipping|x64">
+      <Configuration>Shipping</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Shipping|arm64">
+      <Configuration>Shipping</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Shipping|x64">
+      <Configuration>Win64_arm64ec_Shipping</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Win64_arm64ec_Shipping|arm64">
+      <Configuration>Win64_arm64ec_Shipping</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_Shipping|x64">
+      <Configuration>Linux_Shipping</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Linux_Shipping|arm64">
+      <Configuration>Linux_Shipping</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="LinuxArm64_Shipping|x64">
+      <Configuration>LinuxArm64_Shipping</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="LinuxArm64_Shipping|arm64">
+      <Configuration>LinuxArm64_Shipping</Configuration>
+      <Platform>arm64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{8191F512-D5A5-30E0-B0C6-EA1C78D8F139}</ProjectGuid>
+    <RootNamespace>FTD</RootNamespace>
+  </PropertyGroup>
+  <Import Project="UECommon.props" />
+  <ImportGroup Label="ExtensionSettings" />
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <NMakePreprocessorDefinitions>$(NMakePreprocessorDefinitions)</NMakePreprocessorDefinitions>
+    <IncludePath>$(IncludePath);..\Build\Win64\UnrealEditor\Inc\FTD\UHT;..\Build\Win64\UnrealEditor\Inc\FTD\VNI;..\..\Source;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ActorPickerMode\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ActorPickerMode\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AdvancedPreviewScene\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AdvancedPreviewScene\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnalyticsET\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnalyticsET\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Analytics\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Analytics\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationBlueprintEditor\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationBlueprintEditor\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationCore\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationCore\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationDataController\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationDataController\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationEditMode\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationEditMode\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationEditor\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationEditor\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationWidgets\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AnimationWidgets\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ApplicationCore\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ApplicationCore\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetDefinition\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetDefinition\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetRegistry\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetRegistry\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetTagsEditor\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetTagsEditor\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetTools\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AssetTools\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioEditor\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioEditor\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioExtensions\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioExtensions\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioLinkCore\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioLinkCore\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioLinkEngine\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioLinkEngine\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioMixerCore\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioMixerCore\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioMixerXAudio2\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioMixerXAudio2\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioMixer\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioMixer\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioPlatformConfiguration\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AudioPlatformConfiguration\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AutomationController\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AutomationController\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AutomationTest\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\AutomationTest\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\BlueprintGraph\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\BlueprintGraph\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ChaosCore\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ChaosCore\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ChaosSolverEngine\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ChaosSolverEngine\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ChaosVDRuntime\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ChaosVDRuntime\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Chaos\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Chaos\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ClassViewer\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ClassViewer\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ClothSysRuntimeIntrfc\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ClothSysRuntimeIntrfc\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CollectionManager\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CollectionManager\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CommonMenuExtensions\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CommonMenuExtensions\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Constraints\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Constraints\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ContentBrowserData\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ContentBrowserData\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ContentBrowser\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ContentBrowser\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CookOnTheFly\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CookOnTheFly\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreOnline\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreOnline\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CorePreciseFP\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CorePreciseFP\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VerseVMBytecode;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\CoreUObject\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Core\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Core\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DataflowCore\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DataflowCore\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DataflowEngine\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DataflowEngine\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DataflowSimulation\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DataflowSimulation\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DesktopPlatform\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DesktopPlatform\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DetailCustomizations\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DetailCustomizations\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DeveloperSettings\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DeveloperSettings\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DeveloperToolSettings\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DeveloperToolSettings\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DirectoryWatcher\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\DirectoryWatcher\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Documentation\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Documentation\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EditorConfig\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EditorConfig\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EditorFramework\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EditorFramework\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EditorSubsystem\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EditorSubsystem\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EngineMessages\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EngineMessages\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EngineSettings\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\EngineSettings\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Engine\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Engine\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\FieldNotification\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\FieldNotification\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\FieldSystemEngine\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\FieldSystemEngine\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\FunctionalTesting\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\FunctionalTesting\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GameplayTags\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GameplayTags\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GameplayTasks\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GameplayTasks\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GeometryCollectionEngine\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GeometryCollectionEngine\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GeometryCore\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GeometryCore\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GraphEditor\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\GraphEditor\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\HeadMountedDisplay\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\HeadMountedDisplay\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Horde\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Horde\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\HTTP\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\HTTP\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ImageCore\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ImageCore\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ImageWrapper\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ImageWrapper\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InputCore\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InputCore\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InteractiveToolsFramework\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InteractiveToolsFramework\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InterchangeCore\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InterchangeCore\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InterchangeEngine\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\InterchangeEngine\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\IrisCore\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\IrisCore\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\JsonUtilities\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\JsonUtilities\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Json\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Json\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\KismetCompiler\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\KismetCompiler\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Kismet\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Kismet\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Landscape\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Landscape\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\LevelEditor\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\LevelEditor\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Localization\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Localization\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MainFrame\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MainFrame\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MaterialUtilities\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MaterialUtilities\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Merge\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Merge\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshBuilder\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshBuilder\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshDescription\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshDescription\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshMergeUtilities\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshMergeUtilities\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshReductionInterface\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshReductionInterface\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshUtilitiesCommon\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshUtilitiesCommon\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshUtilities\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MeshUtilities\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MessagingCommon\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MessagingCommon\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Messaging\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Messaging\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MovieSceneCapture\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MovieSceneCapture\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MovieSceneTracks\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MovieSceneTracks\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MovieScene\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MovieScene\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MSQS\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\MSQS\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NavigationSystem\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NavigationSystem\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetCommon\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetCommon\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetCore\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetCore\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetworkFileSystem\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetworkFileSystem\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Networking\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Networking\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetworkReplayStreaming\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\NetworkReplayStreaming\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\OpenGLDrv\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\OpenGLDrv\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PacketHandler\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PacketHandler\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PakFile\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PakFile\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Persona\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Persona\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PhysicsCore\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PhysicsCore\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PhysicsUtilities\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PhysicsUtilities\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Projects\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Projects\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PropertyEditor\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PropertyEditor\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PropertyPath\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\PropertyPath\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RawMesh\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RawMesh\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ReliableHComp\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ReliableHComp\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RenderCore\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RenderCore\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Renderer\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Renderer\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RHI\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RHI\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RSA\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\RSA\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SandboxFile\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SandboxFile\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SceneDepthPickerMode\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SceneDepthPickerMode\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Settings\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Settings\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SignalProcessing\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SignalProcessing\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SkeletalMeshDescription\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SkeletalMeshDescription\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SkeletonEditor\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SkeletonEditor\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SlateCore\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SlateCore\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Slate\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Slate\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Sockets\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Sockets\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SourceControl\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SourceControl\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\StaticMeshDescription\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\StaticMeshDescription\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\StatusBar\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\StatusBar\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\StructViewer\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\StructViewer\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SubobjectDataInterface\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SubobjectDataInterface\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SubobjectEditor\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SubobjectEditor\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SynthBenchmark\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\SynthBenchmark\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TargetPlatform\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TargetPlatform\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TextureBuildUtilities\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TextureBuildUtilities\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TextureFormat\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TextureFormat\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TimeManagement\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TimeManagement\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ToolMenusEditor\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ToolMenusEditor\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ToolMenus\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ToolMenus\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ToolWidgets\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ToolWidgets\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TraceLog\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TraceLog\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TypedElementFramework\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TypedElementFramework\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TypedElementRuntime\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\TypedElementRuntime\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UELibSampleRate\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UELibSampleRate\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UMG\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UMG\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UncontrolledChangelists\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UncontrolledChangelists\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UniversalObjectLocator\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UniversalObjectLocator\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UnrealEdMessages\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UnrealEdMessages\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UnrealEd\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\UnrealEd\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ViewportInteraction\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\ViewportInteraction\VNI;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Voronoi\UHT;$(DefaultSystemIncludePaths);</IncludePath>
+    <NMakeForcedIncludes>$(NMakeForcedIncludes);T:\wt-engine\Engine\Intermediate\Build\Win64\x64\UnrealEditorGPF\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h;$(SolutionDir)Intermediate\Build\Win64\x64\UnrealEditorGPF\Development\FTD\Definitions.FTD.h</NMakeForcedIncludes>
+    <NMakeAssemblySearchPath>$(NMakeAssemblySearchPath)</NMakeAssemblySearchPath>
+    <AdditionalOptions>/std:c++20  /DSAL_NO_ATTRIBUTE_DECLARATIONS=1 /permissive- /Zc:strictStrings- /Zc:__cplusplus /Yu"T:\wt-engine\Engine\Intermediate\Build\Win64\x64\UnrealEditorGPF\Development\UnrealEd\SharedPCH.UnrealEd.Project.ValApi.Cpp20.h"</AdditionalOptions>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Win64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Win64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Win64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\FTD-Win64-Debug.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Win64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|arm64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Win64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Win64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Win64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\FTD-Win64-Debugarm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|arm64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Win64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Debug|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Win64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Win64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Win64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\FTD-Win64-Debugarm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Debug|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Win64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="FTDEditor Win64 Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="FTDEditor Win64 Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>T:\wt-engine\Engine\Binaries\Win64\UnrealEditor-Win64-Debug.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug_Editor|arm64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="FTDEditor Win64 Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="FTDEditor Win64 Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>T:\wt-engine\Engine\Binaries\Win64\UnrealEditor-Win64-Debugarm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug_Editor|arm64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Debug_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="FTDEditor Win64 Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="FTDEditor Win64 Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>T:\wt-engine\Engine\Binaries\Win64\UnrealEditor-Win64-Debugarm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Debug_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Linux_Debug|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Linux Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Linux Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Linux Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Linux\FTD-Linux-Debug</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Linux_Debug|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Linux Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Linux_Debug_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="FTDEditor Linux Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="FTDEditor Linux Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="FTDEditor Linux Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild</NMakeCleanCommandLine>
+    <NMakeOutput>T:\wt-engine\Engine\Binaries\Linux\UnrealEditor-Linux-Debug</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Linux_Debug_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="FTDEditor Linux Debug -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='LinuxArm64_Debug|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD LinuxArm64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD LinuxArm64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD LinuxArm64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\LinuxArm64\FTD-LinuxArm64-Debug</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='LinuxArm64_Debug|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD LinuxArm64 Debug -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugGame|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Win64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Win64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Win64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\FTD-Win64-DebugGame.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DebugGame|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Win64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugGame|arm64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Win64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Win64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Win64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\FTD-Win64-DebugGamearm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DebugGame|arm64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Win64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_DebugGame|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Win64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Win64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Win64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\FTD-Win64-DebugGamearm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_DebugGame|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Win64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugGame_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="FTDEditor Win64 DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="FTDEditor Win64 DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>T:\wt-engine\Engine\Binaries\Win64\UnrealEditor-Win64-DebugGame.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DebugGame_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='DebugGame_Editor|arm64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="FTDEditor Win64 DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="FTDEditor Win64 DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>T:\wt-engine\Engine\Binaries\Win64\UnrealEditor-Win64-DebugGamearm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='DebugGame_Editor|arm64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_DebugGame_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="FTDEditor Win64 DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="FTDEditor Win64 DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>T:\wt-engine\Engine\Binaries\Win64\UnrealEditor-Win64-DebugGamearm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_DebugGame_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Linux_DebugGame|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Linux DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Linux DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Linux DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Linux\FTD-Linux-DebugGame</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Linux_DebugGame|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Linux DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Linux_DebugGame_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="FTDEditor Linux DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="FTDEditor Linux DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="FTDEditor Linux DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild</NMakeCleanCommandLine>
+    <NMakeOutput>T:\wt-engine\Engine\Binaries\Linux\UnrealEditor-Linux-DebugGame</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Linux_DebugGame_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="FTDEditor Linux DebugGame -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='LinuxArm64_DebugGame|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD LinuxArm64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD LinuxArm64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD LinuxArm64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\LinuxArm64\FTD-LinuxArm64-DebugGame</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='LinuxArm64_DebugGame|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD LinuxArm64 DebugGame -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Development|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Win64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Win64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Win64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\FTD.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Development|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Win64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Development|arm64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Win64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Win64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Win64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\FTDarm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Development|arm64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Win64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Development|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Win64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Win64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Win64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\FTDarm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Development|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Win64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Development_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="FTDEditor Win64 Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="FTDEditor Win64 Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>T:\wt-engine\Engine\Binaries\Win64\UnrealEditor.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Development_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Development_Editor|arm64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="FTDEditor Win64 Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="FTDEditor Win64 Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>T:\wt-engine\Engine\Binaries\Win64\UnrealEditorarm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Development_Editor|arm64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Development_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="FTDEditor Win64 Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="FTDEditor Win64 Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>T:\wt-engine\Engine\Binaries\Win64\UnrealEditorarm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Development_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="FTDEditor Win64 Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Linux_Development|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Linux Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Linux Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Linux Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Linux\FTD</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Linux_Development|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Linux Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Linux_Development_Editor|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) -Target="FTDEditor Linux Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) -Target="FTDEditor Linux Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) -Target="FTDEditor Linux Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild</NMakeCleanCommandLine>
+    <NMakeOutput>T:\wt-engine\Engine\Binaries\Linux\UnrealEditor</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Linux_Development_Editor|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) -Target="FTDEditor Linux Development -Project=\"$(SolutionDir)FTD.uproject\"" -Target="ShaderCompileWorker Win64 Development -Project=\"$(SolutionDir)FTD.uproject\" -Quiet" -WaitMutex -FromMsBuild -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='LinuxArm64_Development|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD LinuxArm64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD LinuxArm64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD LinuxArm64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\LinuxArm64\FTD</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='LinuxArm64_Development|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD LinuxArm64 Development -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Test|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Win64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Win64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Win64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\FTD-Win64-Test.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Test|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Win64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Test|arm64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Win64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Win64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Win64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\FTD-Win64-Testarm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Test|arm64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Win64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Test|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Win64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Win64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Win64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\FTD-Win64-Testarm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Test|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Win64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Linux_Test|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Linux Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Linux Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Linux Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Linux\FTD-Linux-Test</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Linux_Test|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Linux Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='LinuxArm64_Test|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD LinuxArm64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD LinuxArm64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD LinuxArm64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\LinuxArm64\FTD-LinuxArm64-Test</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='LinuxArm64_Test|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD LinuxArm64 Test -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Win64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Win64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Win64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\FTD-Win64-Shipping.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Win64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=x64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|arm64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Win64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Win64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Win64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\FTD-Win64-Shippingarm64.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Shipping|arm64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Win64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64 -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Shipping|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Win64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Win64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Win64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Win64\FTD-Win64-Shippingarm64ec.exe</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Win64_arm64ec_Shipping|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Win64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -architecture=arm64ec -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Linux_Shipping|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD Linux Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD Linux Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD Linux Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\Linux\FTD-Linux-Shipping</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Linux_Shipping|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD Linux Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='LinuxArm64_Shipping|x64'">
+    <NMakeBuildCommandLine>$(BuildBatchScript) FTD LinuxArm64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>$(RebuildBatchScript) FTD LinuxArm64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>$(CleanBatchScript) FTD LinuxArm64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild</NMakeCleanCommandLine>
+    <NMakeOutput>..\..\Binaries\LinuxArm64\FTD-LinuxArm64-Shipping</NMakeOutput>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='LinuxArm64_Shipping|x64'">
+    <NMakeCompile>
+      <NMakeCompileFileCommandLine>$(BuildBatchScript) FTD LinuxArm64 Shipping -Project="$(SolutionDir)FTD.uproject" -WaitMutex -FromMsBuild -WorkingDir=$(MSBuildProjectDirectory) -Files=$(SelectedFiles)</NMakeCompileFileCommandLine>
+    </NMakeCompile>
+  </ItemDefinitionGroup>
+  <PropertyGroup>
+    <ClCompile_AdditionalIncludeDirectories>$(NMakeIncludeSearchPath);T:\wt-engine\Engine\Source;T:\wt-engine\Engine\Source\Runtime\Core\Public;T:\wt-engine\Engine\Source\Runtime\Core\Internal;T:\wt-engine\Engine\Source\Runtime\TraceLog\Public;T:\wt-engine\Engine\Source\Runtime\CoreUObject\Public;T:\wt-engine\Engine\Source\Runtime\CoreUObject\Internal;T:\wt-engine\Engine\Source\Runtime\CorePreciseFP\Public;T:\wt-engine\Engine\Source\Runtime\CorePreciseFP\Internal;T:\wt-engine\Engine\Source\Runtime\Engine\Classes;T:\wt-engine\Engine\Source\Runtime\Engine\Public;T:\wt-engine\Engine\Source\Runtime\Engine\Internal;T:\wt-engine\Engine\Source\Runtime\CoreOnline\Public;T:\wt-engine\Engine\Source\Runtime\FieldNotification\Public;T:\wt-engine\Engine\Source\Runtime\Net\Core\Classes;T:\wt-engine\Engine\Source\Runtime\Net\Core\Public;T:\wt-engine\Engine\Source\Runtime\Net\Common\Public;T:\wt-engine\Engine\Source\Runtime\ImageCore\Public;T:\wt-engine\Engine\Source\Runtime\Json\Public;T:\wt-engine\Engine\Source\Runtime\JsonUtilities\Public;T:\wt-engine\Engine\Source\Runtime\SlateCore\Public;T:\wt-engine\Engine\Source\Runtime\DeveloperSettings\Public;T:\wt-engine\Engine\Source\Runtime\InputCore\Classes;T:\wt-engine\Engine\Source\Runtime\InputCore\Public;T:\wt-engine\Engine\Source\Runtime\ApplicationCore\Public;T:\wt-engine\Engine\Source\Runtime\RHI\Public;T:\wt-engine\Engine\Source\Runtime\Slate\Public;T:\wt-engine\Engine\Source\Runtime\ImageWrapper\Public;T:\wt-engine\Engine\Source\Runtime\Messaging\Public;T:\wt-engine\Engine\Source\Runtime\MessagingCommon\Public;T:\wt-engine\Engine\Source\Runtime\RenderCore\Public;T:\wt-engine\Engine\Source\Runtime\RenderCore\Internal;T:\wt-engine\Engine\Source\Runtime\OpenGLDrv\Public;T:\wt-engine\Engine\Source\Runtime\Analytics\AnalyticsET\Public;T:\wt-engine\Engine\Source\Runtime\Analytics\Analytics\Public;T:\wt-engine\Engine\Source\Runtime\Sockets\Public;T:\wt-engine\Engine\Source\Runtime\AssetRegistry\Public;T:\wt-engine\Engine\Source\Runtime\AssetRegistry\Internal;T:\wt-engine\Engine\Source\Runtime\EngineMessages\Public;T:\wt-engine\Engine\Source\Runtime\EngineSettings\Classes;T:\wt-engine\Engine\Source\Runtime\EngineSettings\Public;T:\wt-engine\Engine\Source\Runtime\SynthBenchmark\Public;T:\wt-engine\Engine\Source\Runtime\GameplayTags\Classes;T:\wt-engine\Engine\Source\Runtime\GameplayTags\Public;T:\wt-engine\Engine\Source\Runtime\PacketHandlers\PacketHandler\Classes;T:\wt-engine\Engine\Source\Runtime\PacketHandlers\PacketHandler\Public;T:\wt-engine\Engine\Source\Runtime\PacketHandlers\ReliabilityHandlerComponent\Public;T:\wt-engine\Engine\Source\Runtime\AudioPlatformConfiguration\Public;T:\wt-engine\Engine\Source\Runtime\MeshDescription\Public;T:\wt-engine\Engine\Source\Runtime\StaticMeshDescription\Public;T:\wt-engine\Engine\Source\Runtime\SkeletalMeshDescription\Public;T:\wt-engine\Engine\Source\Runtime\AnimationCore\Public;T:\wt-engine\Engine\Source\Runtime\PakFile\Public;T:\wt-engine\Engine\Source\Runtime\PakFile\Internal;T:\wt-engine\Engine\Source\Runtime\RSA\Public;T:\wt-engine\Engine\Source\Runtime\NetworkReplayStreaming\NetworkReplayStreaming\Public;T:\wt-engine\Engine\Source\Runtime\PhysicsCore\Public;T:\wt-engine\Engine\Source\Runtime\Experimental\ChaosCore\Public;T:\wt-engine\Engine\Source\Runtime\Experimental\Chaos\Public;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\Voronoi\VNI;T:\wt-engine\Engine\Source\Runtime\Experimental\Voronoi\Public;T:\wt-engine\Engine\Source\Runtime\GeometryCore\Public;T:\wt-engine\Engine\Source\Runtime\Experimental\ChaosVisualDebugger\Public;T:\wt-engine\Engine\Source\Runtime\SignalProcessing\Public;T:\wt-engine\Engine\Source\Runtime\AudioExtensions\Public;T:\wt-engine\Engine\Source\Runtime\AudioMixerCore\Public;T:\wt-engine\Engine\Source\Runtime\AudioMixer\Classes;T:\wt-engine\Engine\Source\Runtime\AudioMixer\Public;T:\wt-engine\Engine\Source\Developer\TargetPlatform\Public;T:\wt-engine\Engine\Source\Developer\TextureFormat\Public;T:\wt-engine\Engine\Source\Developer\DesktopPlatform\Public;T:\wt-engine\Engine\Source\Developer\DesktopPlatform\Internal;T:\wt-engine\Engine\Source\Runtime\AudioLink\AudioLinkEngine\Public;T:\wt-engine\Engine\Source\Runtime\AudioLink\AudioLinkCore\Public;T:\wt-engine\Engine\Source\Runtime\CookOnTheFly\Internal;T:\wt-engine\Engine\Source\Runtime\Networking\Public;T:\wt-engine\Engine\Source\Developer\TextureBuildUtilities\Public;T:\wt-engine\Engine\Source\Developer\Horde\Public;T:\wt-engine\Engine\Source\Runtime\ClothingSystemRuntimeInterface\Public;T:\wt-engine\Engine\Source\Runtime\Experimental\Iris\Core\Public;T:\wt-engine\Engine\Source\Runtime\MovieSceneCapture\Public;T:\wt-engine\Engine\Source\Runtime\Renderer\Public;T:\wt-engine\Engine\Source\Runtime\Renderer\Internal;T:\wt-engine\Engine\Shaders\Public;T:\wt-engine\Engine\Shaders\Shared;T:\wt-engine\Engine\Source\Runtime\TypedElementFramework\Tests;T:\wt-engine\Engine\Source\Runtime\TypedElementFramework\Public;T:\wt-engine\Engine\Source\Runtime\TypedElementRuntime\Public;T:\wt-engine\Engine\Source\Developer\AnimationDataController\Public;T:\wt-engine\Engine\Source\Editor\AnimationBlueprintEditor\Public;T:\wt-engine\Engine\Source\Editor\Kismet\Classes;T:\wt-engine\Engine\Source\Editor\Kismet\Public;T:\wt-engine\Engine\Source\Editor\Kismet\Internal;T:\wt-engine\Engine\Source\Editor\Persona\Public;T:\wt-engine\Engine\Source\Editor\SkeletonEditor\Public;T:\wt-engine\Engine\Source\Developer\AnimationWidgets\Public;T:\wt-engine\Engine\Source\Developer\ToolWidgets\Public;T:\wt-engine\Engine\Source\Developer\ToolMenus\Public;T:\wt-engine\Engine\Source\Editor\AnimationEditor\Public;T:\wt-engine\Engine\Source\Editor\AdvancedPreviewScene\Public;T:\wt-engine\Engine\Source\Editor\PropertyEditor\Public;T:\wt-engine\Engine\Source\Editor\EditorConfig\Public;T:\wt-engine\Engine\Source\Editor\EditorFramework\Public;T:\wt-engine\Engine\Source\Editor\EditorSubsystem\Public;T:\wt-engine\Engine\Source\Runtime\InteractiveToolsFramework\Public;T:\wt-engine\Engine\Source\Programs\UnrealLightmass\Public;T:\wt-engine\Engine\Source\Editor\UnrealEd\Classes;T:\wt-engine\Engine\Source\Editor\UnrealEd\Public;T:\wt-engine\Engine\Source\Editor\AssetTagsEditor\Public;T:\wt-engine\Engine\Source\Developer\CollectionManager\Public;T:\wt-engine\Engine\Source\Editor\ContentBrowser\Public;T:\wt-engine\Engine\Source\Developer\AssetTools\Public;T:\wt-engine\Engine\Source\Developer\AssetTools\Internal;T:\wt-engine\Engine\Source\Editor\AssetDefinition\Public;T:\wt-engine\Engine\Source\Developer\Merge\Public;T:\wt-engine\Engine\Source\Editor\ContentBrowserData\Public;T:\wt-engine\Engine\Source\Runtime\Projects\Public;T:\wt-engine\Engine\Source\Runtime\Projects\Internal;T:\wt-engine\Engine\Source\Developer\MeshUtilities\Public;T:\wt-engine\Engine\Source\Developer\MeshMergeUtilities\Public;T:\wt-engine\Engine\Source\Developer\MeshReductionInterface\Public;T:\wt-engine\Engine\Source\Runtime\RawMesh\Public;T:\wt-engine\Engine\Source\Developer\MaterialUtilities\Public;T:\wt-engine\Engine\Source\Editor\KismetCompiler\Public;T:\wt-engine\Engine\Source\Runtime\GameplayTasks\Classes;T:\wt-engine\Engine\Source\Runtime\GameplayTasks\Public;T:\wt-engine\Engine\Source\Editor\ClassViewer\Public;T:\wt-engine\Engine\Source\Developer\DirectoryWatcher\Public;T:\wt-engine\Engine\Source\Editor\Documentation\Public;T:\wt-engine\Engine\Source\Editor\MainFrame\Public;T:\wt-engine\Engine\Source\Runtime\SandboxFile\Public;T:\wt-engine\Engine\Source\Developer\SourceControl\Public;T:\wt-engine\Engine\Source\Developer\UncontrolledChangelists\Public;T:\wt-engine\Engine\Source\Editor\UnrealEdMessages\Classes;T:\wt-engine\Engine\Source\Editor\UnrealEdMessages\Public;T:\wt-engine\Engine\Source\Editor\BlueprintGraph\Classes;T:\wt-engine\Engine\Source\Editor\BlueprintGraph\Public;T:\wt-engine\Engine\Source\Runtime\Online\HTTP\Public;T:\wt-engine\Engine\Source\Runtime\Online\HTTP\Internal;T:\wt-engine\Engine\Source\Developer\FunctionalTesting\Classes;T:\wt-engine\Engine\Source\Developer\FunctionalTesting\Public;T:\wt-engine\Engine\Source\Developer\AutomationController\Public;T:\wt-engine\Engine\Source\Runtime\AutomationTest\Public;T:\wt-engine\Engine\Source\Developer\Localization\Public;T:\wt-engine\Engine\Source\Editor\AudioEditor\Classes;T:\wt-engine\Engine\Source\Editor\AudioEditor\Public;T:\wt-engine\Engine\Source\ThirdParty\libSampleRate\Public;T:\wt-engine\Engine\Source\Editor\LevelEditor\Public;T:\wt-engine\Engine\Source\Editor\CommonMenuExtensions\Public;T:\wt-engine\Engine\Source\Developer\Settings\Public;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\VREditor\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\VREditor\VNI;T:\wt-engine\Engine\Source\Editor\VREditor\Public;T:\wt-engine\Engine\Source\Editor\ViewportInteraction\Public;T:\wt-engine\Engine\Source\Runtime\HeadMountedDisplay\Public;T:\wt-engine\Engine\Source\Runtime\Landscape\Classes;T:\wt-engine\Engine\Source\Runtime\Landscape\Public;T:\wt-engine\Engine\Source\Editor\DetailCustomizations\Public;T:\wt-engine\Engine\Source\Editor\GraphEditor\Public;T:\wt-engine\Engine\Source\Editor\StructViewer\Public;T:\wt-engine\Engine\Source\Runtime\NetworkFileSystem\Public;T:\wt-engine\Engine\Source\Runtime\UMG\Public;T:\wt-engine\Engine\Source\Runtime\MovieScene\Public;T:\wt-engine\Engine\Source\Runtime\TimeManagement\Public;T:\wt-engine\Engine\Source\Runtime\UniversalObjectLocator\Public;T:\wt-engine\Engine\Source\Runtime\MovieSceneTracks\Public;T:\wt-engine\Engine\Source\Runtime\Experimental\Animation\Constraints\Public;T:\wt-engine\Engine\Source\Runtime\PropertyPath\Public;T:\wt-engine\Engine\Source\Runtime\NavigationSystem\Public;T:\wt-engine\Engine\Source\Runtime\Experimental\GeometryCollectionEngine\Public;T:\wt-engine\Engine\Source\Runtime\Experimental\FieldSystem\Source\FieldSystemEngine\Public;T:\wt-engine\Engine\Source\Runtime\Experimental\ChaosSolverEngine\Public;T:\wt-engine\Engine\Source\Runtime\Experimental\Dataflow\Core\Public;T:\wt-engine\Engine\Source\Runtime\Experimental\Dataflow\Engine\Public;T:\wt-engine\Engine\Source\Runtime\Experimental\Dataflow\Simulation\Public;T:\wt-engine\Engine\Source\Developer\MeshBuilder\Public;T:\wt-engine\Engine\Source\Runtime\MeshUtilitiesCommon\Public;T:\wt-engine\Engine\Source\Runtime\MaterialShaderQualitySettings\Classes;T:\wt-engine\Engine\Source\Editor\ToolMenusEditor\Public;T:\wt-engine\Engine\Source\Editor\StatusBar\Public;T:\wt-engine\Engine\Source\Runtime\Interchange\Core\Public;T:\wt-engine\Engine\Source\Runtime\Interchange\Engine\Public;T:\wt-engine\Engine\Source\Developer\DeveloperToolSettings\Classes;T:\wt-engine\Engine\Source\Developer\DeveloperToolSettings\Public;T:\wt-engine\Engine\Source\Editor\SubobjectDataInterface\Public;T:\wt-engine\Engine\Source\Editor\SubobjectEditor\Public;T:\wt-engine\Engine\Source\Developer\PhysicsUtilities\Public;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\WidgetRegistration\UHT;T:\wt-engine\Engine\Intermediate\Build\Win64\UnrealEditor\Inc\WidgetRegistration\VNI;T:\wt-engine\Engine\Source\Developer\WidgetRegistration\Public;T:\wt-engine\Engine\Source\Editor\ActorPickerMode\Public;T:\wt-engine\Engine\Source\Editor\SceneDepthPickerMode\Public;T:\wt-engine\Engine\Source\Editor\AnimationEditMode\Public;T:\wt-engine\Engine\Plugins\EnhancedInput\Intermediate\Build\Win64\UnrealEditor\Inc\EnhancedInput\UHT;T:\wt-engine\Engine\Plugins\EnhancedInput\Intermediate\Build\Win64\UnrealEditor\Inc\EnhancedInput\VNI;T:\wt-engine\Engine\Plugins\EnhancedInput\Source;T:\wt-engine\Engine\Plugins\EnhancedInput\Source\EnhancedInput\Public;T:\wt-engine\Engine\Source\ThirdParty\GuidelinesSupportLibrary\GSL-1144\include;T:\wt-engine\Engine\Source\ThirdParty\RapidJSON\1.1.0;T:\wt-engine\Engine\Source\ThirdParty\LibTiff\Source\Win64;T:\wt-engine\Engine\Source\ThirdParty\LibTiff\Source;T:\wt-engine\Engine\Source\ThirdParty\OpenGL</ClCompile_AdditionalIncludeDirectories>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="..\..\FTD.uproject"/>
+    <None Include="..\..\Source\FTD.Target.cs"/>
+    <None Include="..\..\Source\FTDEditor.Target.cs"/>
+    <None Include="..\..\Config\DefaultEditor.ini"/>
+    <None Include="..\..\Config\DefaultEngine.ini"/>
+    <None Include="..\..\Config\DefaultGame.ini"/>
+    <None Include="..\..\Config\DefaultInput.ini"/>
+    <None Include="..\..\Source\FTD\FTD.Build.cs"/>
+    <ClCompile Include="..\..\Source\FTD\FTD.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\FTD\FTD.h">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+  </ItemGroup>
+  <ItemDefinitionGroup>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <PropertyGroup>
+    <CleanDependsOn> $(CleanDependsOn); </CleanDependsOn>
+    <CppCleanDependsOn></CppCleanDependsOn>
+  </PropertyGroup>
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
